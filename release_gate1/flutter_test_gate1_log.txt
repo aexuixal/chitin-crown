@@ -1,0 +1,66 @@
+00:00 +0: loading /home/antigravity/kerajaan-serangga/chitin_crown/test/widget_test.dart
+00:00 +0: /home/antigravity/kerajaan-serangga/chitin_crown/test/widget_test.dart: ChitinCrownApp smoke test renders Gate 1 build screen
+00:00 +1: /home/antigravity/kerajaan-serangga/chitin_crown/test/widget_test.dart: ChitinCrownApp smoke test renders Gate 1 build screen
+00:00 +2: /home/antigravity/kerajaan-serangga/chitin_crown/test/widget_test.dart: ChitinCrownApp smoke test renders Gate 1 build screen
+00:00 +3: /home/antigravity/kerajaan-serangga/chitin_crown/test/widget_test.dart: ChitinCrownApp smoke test renders Gate 1 build screen
+00:00 +3: /home/antigravity/kerajaan-serangga/chitin_crown/test/gate1_deterministic_test.dart: 4. Full 5-round Mini-Run simulation with SEED 482910 and complete RoundAuditLog
+=== RONDE 1: Pos Penjaga Pinggir ===
+Hasil: MENANG (Persentase HP Waktu Habis) | Nyawa Koloni: 3
+HP Plot Pemain: 14/22 | HP Plot Rival: 0/16
+Plot Pemain: Sarang Tentara Lv.2 (A,3) (14/14), Sarang Pekerja Lv.1 (B,3) (0/8)
+Plot Rival: Sarang Laba Kecil Lv.1 (A,6) (0/8), Kantung Penenun Lv.1 (B,6) (0/8)
+Aturan Prototype Gate 1: Plot pemain yang hancur otomatis dipulihkan untuk ronde berikutnya.
+ - Sarang Laba Kecil Rival di (A,6) hancur!
+ - Kantung Penenun Rival di (B,6) hancur!
+ - Sarang Pekerja Pemain di (B,3) hancur!
+
+=== RONDE 2: Jebakan Benang ===
+Hasil: MENANG (Persentase HP Waktu Habis) | Nyawa Koloni: 3
+HP Plot Pemain: 21/36 | HP Plot Rival: 0/26
+Plot Pemain: Sarang Tentara Lv.2 (A,3) (13/14), Sarang Pekerja Lv.1 (B,3) (8/8), Barikade Ranting Lv.1 (C,3) (0/14)
+Plot Rival: Kantung Penenun Lv.1 (A,6) (0/8), Kantung Penenun Lv.1 (C,6) (0/8), Kelenjar Jaring Lv.1 (B,7) (0/10)
+Aturan Prototype Gate 1: Plot pemain yang hancur otomatis dipulihkan untuk ronde berikutnya.
+ - Kantung Penenun Rival di (A,6) hancur!
+ - Kelenjar Jaring Rival di (B,7) hancur!
+ - Kantung Penenun Rival di (C,6) hancur!
+ - Barikade Ranting Pemain di (C,3) hancur!
+
+=== RONDE 3: Serbuan Pelompat ===
+Hasil: KALAH (Persentase HP Waktu Habis) | Nyawa Koloni: 2
+HP Plot Pemain: 0/48 | HP Plot Rival: 0/28
+Plot Pemain: Sarang Tentara Lv.2 (A,3) (0/14), Sarang Pekerja Lv.1 (B,3) (0/8), Barikade Ranting Lv.1 (C,3) (0/14), Kamar Telur Lv.1 (A,2) (0/12)
+Plot Rival: Barikade Sutra Lv.1 (B,6) (0/12), Sarang Pelompat Lv.1 (A,7) (0/8), Sarang Pelompat Lv.1 (C,7) (0/8)
+Aturan Prototype Gate 1: Plot pemain yang hancur otomatis dipulihkan untuk ronde berikutnya.
+ - Barikade Ranting Pemain di (C,3) hancur!
+ - Barikade Sutra Rival di (B,6) hancur!
+ - Sarang Pelompat Rival di (A,7) hancur!
+ - Sarang Tentara Pemain di (A,3) hancur!
+ - Sarang Pelompat Rival di (C,7) hancur!
+
+=== RONDE 4: Ekspansi Sindikat ===
+Hasil: MENANG (Persentase HP Waktu Habis) | Nyawa Koloni: 2
+HP Plot Pemain: 22/66 | HP Plot Rival: 6/40
+Plot Pemain: Sarang Tentara Lv.2 (A,3) (0/14), Sarang Pekerja Lv.1 (B,3) (0/8), Barikade Ranting Lv.1 (C,3) (0/14), Kamar Telur Lv.1 (A,2) (12/12), Kantung Penenun Lv.1 (B,2) (0/8), Terowongan Feromon Lv.1 (C,2) (10/10)
+Plot Rival: Kelenjar Jaring Lv.1 (A,6) (0/10), Sarang Laba Kecil Lv.1 (B,6) (0/8), Kelenjar Jaring Lv.1 (C,6) (0/10), Altar Belalang Lv.1 (B,7) (6/12)
+Kanibal: Rival Altar Belalang di (B,7) memakan 1 Laba Kecil dari (B,6) (+4 HP, +2 ATK; sisa pasukan plot asal: 1).
+Aturan Prototype Gate 1: Plot pemain yang hancur otomatis dipulihkan untuk ronde berikutnya.
+ - Rival Altar Belalang di (B,7) memakan 1 Laba Kecil dari (B,6) (+4 HP, +2 ATK; sisa pasukan plot asal: 1).
+ - Kelenjar Jaring Rival di (A,6) hancur!
+ - Sarang Pekerja Pemain di (B,3) hancur!
+ - Kantung Penenun Pemain di (B,2) hancur!
+ - Sarang Laba Kecil Rival di (B,6) hancur!
+
+=== RONDE 5: Perjamuan Matriarch Belalang (Mini-Boss) ===
+Hasil: KALAH (Persentase HP Waktu Habis) | Nyawa Koloni: 1
+HP Plot Pemain: 0/86 | HP Plot Rival: 46/66
+Plot Pemain: Sarang Tentara Lv.2 (A,3) (0/14), Sarang Pekerja Lv.2 (B,3) (0/12), Barikade Ranting Lv.1 (C,3) (0/14), Kamar Telur Lv.1 (A,2) (0/12), Kantung Penenun Lv.1 (B,2) (0/8), Terowongan Feromon Lv.1 (C,2) (0/10), Pos Semut Pintu Lv.1 (A,1) (0/16)
+Plot Rival: Sarang Laba Kecil Lv.2 (A,6) (0/12), Sarang Laba Kecil Lv.2 (B,6) (12/12), Kelenjar Jaring Lv.1 (C,6) (10/10), Sarang Pelompat Lv.1 (A,7) (0/8), Altar Belalang Lv.2 (B,7) (16/16), Sarang Pelompat Lv.1 (C,7) (8/8)
+Kanibal: Rival Altar Belalang di (B,7) memakan 1 Laba Kecil Lv2 dari (B,6) (+6 HP, +3 ATK; sisa pasukan plot asal: 2).
+ - Rival Altar Belalang di (B,7) memakan 1 Laba Kecil Lv2 dari (B,6) (+6 HP, +3 ATK; sisa pasukan plot asal: 2).
+ - Terowongan Feromon Pemain di (C,2) hancur!
+ - Barikade Ranting Pemain di (C,3) hancur!
+ - Pekerja menggotong bangkai -> Kamar Telur menetaskan Larva Tentara!
+ - Pos Semut Pintu Pemain di (A,1) hancur!
+
+00:00 +4: /home/antigravity/kerajaan-serangga/chitin_crown/test/widget_test.dart: ChitinCrownApp smoke test renders Gate 1 build screen
+00:00 +5: All tests passed!
