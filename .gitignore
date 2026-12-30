@@ -1,0 +1,8 @@
+chitin_crown/build/
+chitin_crown/.dart_tool/
+chitin_crown/.gradle/
+chitin_crown/android/.gradle/
+chitin_crown/android/app/build/
+release_gate1/
+*.apk
+*.tar.gz
